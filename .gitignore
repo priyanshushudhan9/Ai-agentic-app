@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+
+# Misc
+/captures
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.apks
+*.aar
+*.aaw
+*.jar
+*.class
+*.dex
+
+# Proguard
+proguard/
+
+# Keystore
+*.jks
+*.keystore
